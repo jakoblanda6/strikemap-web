@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jakoblanda6.github.io/strikemap-web/sitemap.xml

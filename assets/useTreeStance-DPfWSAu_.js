@@ -1,0 +1,1 @@
+import{w as e}from"./usage-J_yIwTFX.js";var t=e()(e=>({stance:`regular`,setStance:t=>e({stance:t})})),n=(e,t=`regular`)=>`/move/${e}${t===`regular`?``:`?stance=${t}`}`;export{t as n,n as t};

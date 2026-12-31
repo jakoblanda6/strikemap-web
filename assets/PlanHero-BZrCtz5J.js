@@ -1,0 +1,1 @@
+import{t as e}from"./Still-77SB0l2c.js";/* empty css                */import{m as t}from"./usage-J_yIwTFX.js";var n=t();function r({move:t,children:r}){return n.jsxs(`section`,{className:`wo-hero`,children:[n.jsx(e,{move:t,className:`wo-hero-pic`}),n.jsx(`div`,{className:`wo-hero-text`,children:r})]})}export{r as t};

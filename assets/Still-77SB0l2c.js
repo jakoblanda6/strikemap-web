@@ -1,0 +1,1 @@
+import{b as e,m as t}from"./usage-J_yIwTFX.js";var n=t(),r=e=>`./stills/${e}.webp`;function i({move:t,className:i=``,zoom:a}){let o=e(e=>e.profile.stance===`southpaw`);return n.jsx(`span`,{className:`still${a?` zoom`:``} ${i}`,"aria-hidden":`true`,children:n.jsx(`img`,{className:o?`flip`:void 0,src:r(t),alt:``,loading:`lazy`,decoding:`async`,draggable:!1})})}export{i as t};

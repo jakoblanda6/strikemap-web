@@ -1,0 +1,1 @@
+var e=[`regular`,`switch`];export{e as t};
